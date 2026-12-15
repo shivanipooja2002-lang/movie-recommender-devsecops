@@ -1,0 +1,7 @@
+myenv/
+.git/
+.gitignore
+__pycache__/
+.ipynb_checkpoints/
+*.ipynb
+*.pkl
